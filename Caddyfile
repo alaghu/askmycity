@@ -7,6 +7,9 @@ askmycity.duckdns.org {
         root * /srv/html
         file_server
     }
+    handle /askmycity-next* {
+        reverse_proxy host.docker.internal:3001
+    }
     handle {
         reverse_proxy host.docker.internal:8000
     }
