@@ -1,0 +1,12 @@
+venv/
+data/
+metabase/
+*.db
+*.db-wal
+*.db-shm
+*.parquet
+*.log
+__pycache__/
+*.pyc
+.env
+*.tmp

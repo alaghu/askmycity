@@ -1,0 +1,3219 @@
+{
+  "crawler": {
+    "command": "siteone-crawler --url=https://json-format.com --workers=6 --max-reqs-per-sec=12 --max-visited-urls=250 --output-html-report=/opt/crawler-stack/data/html/ondemand/json-format.com-06d285e7.html",
+    "executedAt": "2026-12-15 23:07:30",
+    "finalUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/26.0.0.0 Safari/537.36 SiteOne-Crawler/2.5.1.20260627",
+    "hostname": "siteone-crawler-node",
+    "name": "SiteOne Crawler",
+    "version": "2.5.1.20260627"
+  },
+  "extraColumnsFromAnalysis": [
+    {
+      "customGroup": null,
+      "customMethod": null,
+      "customPattern": null,
+      "length": 8,
+      "name": "Access.",
+      "truncate": false
+    },
+    {
+      "customGroup": null,
+      "customMethod": null,
+      "customPattern": null,
+      "length": 8,
+      "name": "Best pr.",
+      "truncate": false
+    }
+  ],
+  "options": {
+    "acceptEncoding": "gzip, deflate, br",
+    "acceptInvalidCerts": false,
+    "addHostToOutputFile": false,
+    "addRandomQueryParams": false,
+    "addTimestampToOutputFile": false,
+    "aiActions": [
+      "seo",
+      "typos",
+      "summary"
+    ],
+    "aiApiKey": null,
+    "aiApiKeyEnv": null,
+    "aiApiKeyFile": null,
+    "aiCacheDir": "/opt/crawler-stack/tmp/ai-cache",
+    "aiDryRun": false,
+    "aiEndpoint": null,
+    "aiExclude": [],
+    "aiExtraBody": null,
+    "aiInclude": [],
+    "aiLanguage": null,
+    "aiMaxConcurrency": 4,
+    "aiMaxPages": 100,
+    "aiMaxReqsPerSec": null,
+    "aiMaxTokens": 32000,
+    "aiModel": null,
+    "aiPrompt": null,
+    "aiPromptFile": null,
+    "aiProvider": "openai-compatible",
+    "aiSeoAffectsScore": false,
+    "aiSynthesisExtraBody": null,
+    "aiTemperature": 0.0,
+    "aiTimeout": 180,
+    "aiUseMaxCompletionTokens": false,
+    "allowedDomainsForCrawling": [],
+    "allowedDomainsForExternalFiles": [],
+    "analyzerFilterRegex": null,
+    "browserAutoDownload": false,
+    "browserHeadful": false,
+    "browserNoSandbox": false,
+    "browserPath": null,
+    "browserRenderAll": false,
+    "browserTimeout": 30,
+    "browserWait": "networkidle",
+    "browserWaitExtraMs": 0,
+    "browserWorkers": 3,
+    "ci": false,
+    "ciBaseline": null,
+    "ciFailOnCode": [],
+    "ciGithubAnnotations": false,
+    "ciIgnoreCode": [],
+    "ciJunitFile": null,
+    "ciMax404": 0,
+    "ciMax5xx": 0,
+    "ciMaxAvgResponse": null,
+    "ciMaxCriticals": 0,
+    "ciMaxScoreDrop": null,
+    "ciMaxWarnings": null,
+    "ciMinAccessibility": 3.0,
+    "ciMinAssets": 10,
+    "ciMinBestPractices": 5.0,
+    "ciMinDocuments": 0,
+    "ciMinPages": 10,
+    "ciMinPerformance": 5.0,
+    "ciMinScore": 5.0,
+    "ciMinSecurity": 5.0,
+    "ciMinSeo": 5.0,
+    "consoleMaxMessages": 100,
+    "consoleMsgMaxChars": 200,
+    "consoleTotalMaxKb": 128,
+    "consoleWidth": null,
+    "debug": false,
+    "debugLogFile": null,
+    "debugUrlRegex": [],
+    "device": "desktop",
+    "disableAllAssets": false,
+    "disableAstroInlineModules": false,
+    "disableFiles": false,
+    "disableFonts": false,
+    "disableImages": false,
+    "disableJavascript": false,
+    "disableStyles": false,
+    "doNotTruncateUrl": false,
+    "extraColumns": [],
+    "extraColumnsNamesOnly": [],
+    "fastestMaxTime": 1.0,
+    "fastestTopLimit": 20,
+    "forceColor": false,
+    "forceRelativeUrls": false,
+    "hideColumns": [],
+    "hideProgressBar": false,
+    "htmlReportOptions": null,
+    "htmlToMarkdownFile": null,
+    "htmlToMarkdownOutput": null,
+    "httpAuth": null,
+    "httpCacheCompression": false,
+    "httpCacheDir": "/home/ubuntu/.cache/siteone-crawler/http-cache",
+    "httpCacheTtl": 86400,
+    "ignoreHtmlComments": false,
+    "ignoreRegex": [],
+    "ignoreRobotsTxt": false,
+    "ignoreStoreFileError": false,
+    "includeRegex": [],
+    "keepQueryParams": [],
+    "mailFrom": "siteone-crawler@your-hostname.com",
+    "mailFromName": "SiteOne Crawler",
+    "mailSmtpHost": "localhost",
+    "mailSmtpPass": null,
+    "mailSmtpPort": 25,
+    "mailSmtpUser": null,
+    "mailSubjectTemplate": "Crawler Report for %domain% (%date%)",
+    "mailTo": [],
+    "markdownDisableFiles": false,
+    "markdownDisableImages": false,
+    "markdownExcludeSelector": [],
+    "markdownExportDir": null,
+    "markdownExportSingleFile": null,
+    "markdownExportStoreOnlyUrlRegex": [],
+    "markdownIgnoreStoreFileError": false,
+    "markdownMoveContentBeforeH1ToEnd": false,
+    "markdownRemoveLinksAndImagesFromSingleFile": false,
+    "markdownReplaceContent": [],
+    "markdownReplaceQueryString": [],
+    "maxDepth": 0,
+    "maxHeadingLevel": 3,
+    "maxNon200ResponsesPerBasename": 5,
+    "maxQueueLength": 9000,
+    "maxReqsPerSec": 12.0,
+    "maxSkippedUrls": 10000,
+    "maxUrlLength": 2083,
+    "maxVisitedUrls": 250,
+    "memoryLimit": "2048M",
+    "noColor": false,
+    "offlineExportDir": null,
+    "offlineExportLowercase": false,
+    "offlineExportNoAutoRedirectHtml": false,
+    "offlineExportNoUrlRewriting": false,
+    "offlineExportPreserveUrlStructure": false,
+    "offlineExportPreserveUrls": false,
+    "offlineExportRemoveUnwantedCode": true,
+    "offlineExportStoreOnlyUrlRegex": [],
+    "outputHtmlReport": "/opt/crawler-stack/data/html/ondemand/json-format.com-06d285e7.html",
+    "outputJsonFile": "/opt/crawler-stack/tmp/json-format.com.output.20261215-230730.json",
+    "outputTextFile": "/opt/crawler-stack/tmp/json-format.com.output.20261215-230730.txt",
+    "outputType": "text",
+    "proxy": null,
+    "regexFilteringOnlyForPages": false,
+    "removeAllAnchorListeners": false,
+    "removeQueryParams": false,
+    "replaceContent": [],
+    "replaceQueryString": [],
+    "resolve": [],
+    "resultStorage": "memory",
+    "resultStorageCompression": false,
+    "resultStorageDir": "/opt/crawler-stack/tmp/result-storage",
+    "rowsLimit": 200,
+    "screenshotFormat": "png",
+    "screenshotMode": "viewport",
+    "screenshotQuality": 80,
+    "screenshotViewport": "1920x1080",
+    "screenshots": false,
+    "screenshotsDir": null,
+    "serveBindAddress": "127.0.0.1",
+    "serveMarkdownDir": null,
+    "serveOfflineDir": null,
+    "servePort": 8321,
+    "showHelpOnly": false,
+    "showInlineCriticals": false,
+    "showInlineWarnings": false,
+    "showSchemeAndHost": false,
+    "showVersionOnly": false,
+    "singleForeignPage": false,
+    "singlePage": false,
+    "sitemapBasePriority": 0.5,
+    "sitemapPriorityIncrease": 0.1,
+    "sitemapTxtFile": null,
+    "sitemapXmlFile": null,
+    "slowestMaxTime": 3.0,
+    "slowestMinTime": 0.01,
+    "slowestTopLimit": 20,
+    "timeout": 5,
+    "timezone": null,
+    "transformUrl": [],
+    "uploadEnabled": false,
+    "uploadPassword": null,
+    "uploadRetention": "30d",
+    "uploadTimeout": 3600,
+    "uploadTo": "https://crawler.siteone.io/up",
+    "url": "https://json-format.com",
+    "urlColumnSize": null,
+    "urlList": null,
+    "urlListUrls": [],
+    "userAgent": null,
+    "websocketServer": null,
+    "workers": 6
+  },
+  "qualityScores": {
+    "categories": [
+      {
+        "code": "performance",
+        "deductions": [],
+        "label": "Excellent",
+        "name": "Performance",
+        "score": 10.0,
+        "weight": 0.2
+      },
+      {
+        "code": "seo",
+        "deductions": [],
+        "label": "Excellent",
+        "name": "SEO",
+        "score": 10.0,
+        "weight": 0.2
+      },
+      {
+        "code": "security",
+        "deductions": [
+          {
+            "fix": "Add the missing security headers (CSP, HSTS, X-Content-Type-Options) and harden cookies (Secure/HttpOnly/SameSite).",
+            "points": 2.0,
+            "reason": "3 page(s) with critical security findings"
+          }
+        ],
+        "label": "Good",
+        "name": "Security",
+        "score": 8.0,
+        "weight": 0.25
+      },
+      {
+        "code": "accessibility",
+        "deductions": [
+          {
+            "fix": "Wrap the primary content in a single <main> element (or role=\"main\").",
+            "points": 0.2,
+            "reason": "1 page(s) without a main landmark"
+          }
+        ],
+        "label": "Excellent",
+        "name": "Accessibility",
+        "score": 9.8,
+        "weight": 0.2
+      },
+      {
+        "code": "best-practices",
+        "deductions": [
+          {
+            "fix": "Enable Brotli (or at least gzip) compression for text assets on the server/CDN.",
+            "points": 0.5,
+            "reason": "No Brotli compression support"
+          },
+          {
+            "fix": "Serve images in a modern format (WebP or AVIF) for better compression.",
+            "points": 0.3,
+            "reason": "No WebP image support"
+          },
+          {
+            "fix": "Consider AVIF for the best image compression (alongside or instead of WebP).",
+            "points": 0.1,
+            "reason": "No AVIF image support"
+          }
+        ],
+        "label": "Excellent",
+        "name": "Best Practices",
+        "score": 9.1,
+        "weight": 0.15
+      }
+    ],
+    "overall": {
+      "code": "overall",
+      "deductions": [],
+      "label": "Excellent",
+      "name": "Overall",
+      "score": 9.3,
+      "weight": 1.0
+    }
+  },
+  "results": [
+    {
+      "cacheLifetime": 0,
+      "cacheTypeFlags": 317,
+      "elapsedTime": 0.004,
+      "extras": [],
+      "size": 3937,
+      "status": "200",
+      "type": 1,
+      "url": "https://json-format.com/"
+    },
+    {
+      "cacheLifetime": 0,
+      "cacheTypeFlags": 317,
+      "elapsedTime": 0.025,
+      "extras": [],
+      "size": 1628481,
+      "status": "200",
+      "type": 2,
+      "url": "https://json-format.com/assets/index-DVJJFwkH.js"
+    },
+    {
+      "cacheLifetime": 0,
+      "cacheTypeFlags": 317,
+      "elapsedTime": 0.005,
+      "extras": [],
+      "size": 65130,
+      "status": "200",
+      "type": 3,
+      "url": "https://json-format.com/assets/index-8Nf1q_kr.css"
+    },
+    {
+      "cacheLifetime": 0,
+      "cacheTypeFlags": 317,
+      "elapsedTime": 0.01,
+      "extras": [],
+      "size": 179447,
+      "status": "200",
+      "type": 4,
+      "url": "https://json-format.com/assets/favicon-CJSpXyKz.ico"
+    },
+    {
+      "cacheLifetime": 0,
+      "cacheTypeFlags": 317,
+      "elapsedTime": 0.005,
+      "extras": [],
+      "size": 37664,
+      "status": "200",
+      "type": 2,
+      "url": "https://json-format.com/assets/jsonToTableWorker-DT6XPnf2.js"
+    }
+  ],
+  "stats": {
+    "countByStatus": {
+      "200": 5
+    },
+    "totalExecutionTime": 2.705,
+    "totalRequestsTimes": 0.048,
+    "totalRequestsTimesAvg": 0.01,
+    "totalRequestsTimesMax": 0.025,
+    "totalRequestsTimesMin": 0.004,
+    "totalRequestsTimesP90": 0.004,
+    "totalSize": 1914659,
+    "totalSizeFormatted": "2 MB",
+    "totalUrls": 5
+  },
+  "summary": {
+    "items": [
+      {
+        "aplCode": "security",
+        "status": "CRITICAL",
+        "text": "Security - 3 pages(s) with critical finding(s)."
+      },
+      {
+        "aplCode": "skipped",
+        "status": "WARNING",
+        "text": "Skipped URLs - 7 skipped URLs found"
+      },
+      {
+        "aplCode": "brotli-support",
+        "status": "WARNING",
+        "text": "1 page(s) do not support Brotli compression."
+      },
+      {
+        "aplCode": "webp-support",
+        "status": "WARNING",
+        "text": "No WebP image found on the website."
+      },
+      {
+        "aplCode": "avif-support",
+        "status": "WARNING",
+        "text": "No AVIF image found on the website."
+      },
+      {
+        "aplCode": "pages-without-main-landmark",
+        "status": "WARNING",
+        "text": "1 page(s) without a main landmark"
+      },
+      {
+        "aplCode": "robots-txt-json-format.com",
+        "status": "NOTICE",
+        "text": "Loaded robots.txt for domain 'json-format.com': status code 200, size 23 B and took 133 ms."
+      },
+      {
+        "aplCode": "external-urls",
+        "status": "NOTICE",
+        "text": "External URLs - 7 external URL(s) found"
+      },
+      {
+        "aplCode": "seo-canonical-missing",
+        "status": "NOTICE",
+        "text": "1 page(s) without a rel=canonical link"
+      },
+      {
+        "aplCode": "static-assets-short-cache",
+        "status": "NOTICE",
+        "text": "4 static asset(s) use a short or revalidate-only cache policy (< 1 day)"
+      },
+      {
+        "aplCode": "dns-ipv6",
+        "status": "NOTICE",
+        "text": "DNS IPv6: domain json-format.com does not support IPv6 (DNS server: 127.0.0.53)"
+      },
+      {
+        "aplCode": "redirects",
+        "status": "OK",
+        "text": "Redirects - no redirects found"
+      },
+      {
+        "aplCode": "404",
+        "status": "OK",
+        "text": "404 OK - all pages exists, no non-existent pages found"
+      },
+      {
+        "aplCode": "ssl-signature-strong",
+        "status": "OK",
+        "text": "SSL/TLS certificate uses a strong signature algorithm (sha256WithRSAEncryption)."
+      },
+      {
+        "aplCode": "ssl-key-strong",
+        "status": "OK",
+        "text": "SSL/TLS certificate uses a strong public key (RSA 2048 bits)."
+      },
+      {
+        "aplCode": "ssl-certificate-trusted",
+        "status": "OK",
+        "text": "SSL/TLS certificate chain is trusted by the system CA store."
+      },
+      {
+        "aplCode": "ssl-protocols-modern",
+        "status": "OK",
+        "text": "Only modern TLS protocols are supported (no SSLv3 / TLS 1.0 / TLS 1.1)."
+      },
+      {
+        "aplCode": "ssl-protocol-tls13",
+        "status": "OK",
+        "text": "Modern TLS 1.3 is supported."
+      },
+      {
+        "aplCode": "ssl-certificate-valid",
+        "status": "OK",
+        "text": "SSL/TLS certificate is valid until Mar 19 23:59:59 2027 GMT. Issued by C = US, O = Amazon, CN = Amazon RSA 2048 M04. Subject is CN = *.json-format.com."
+      },
+      {
+        "aplCode": "certificate-info",
+        "status": "OK",
+        "text": "SSL/TLS certificate issued by 'C = US, O = Amazon, CN = Amazon RSA 2048 M04'."
+      },
+      {
+        "aplCode": "slowUrls",
+        "status": "OK",
+        "text": "Performance OK - all non-media URLs are faster than 3 seconds"
+      },
+      {
+        "aplCode": "seo-title-missing",
+        "status": "OK",
+        "text": "All indexable pages have a <title>"
+      },
+      {
+        "aplCode": "seo-meta-description-missing",
+        "status": "OK",
+        "text": "All indexable pages have a meta description"
+      },
+      {
+        "aplCode": "unique-headers",
+        "status": "OK",
+        "text": "HTTP headers - found 15 unique headers"
+      },
+      {
+        "aplCode": "static-assets-uncacheable",
+        "status": "OK",
+        "text": "All static assets are cacheable"
+      },
+      {
+        "aplCode": "title-uniqueness",
+        "status": "OK",
+        "text": "Only one title provided for uniqueness check."
+      },
+      {
+        "aplCode": "meta-description-uniqueness",
+        "status": "OK",
+        "text": "Only one meta description provided for uniqueness check."
+      },
+      {
+        "aplCode": "pages-with-missing-quotes",
+        "status": "OK",
+        "text": "All pages have quoted attributes"
+      },
+      {
+        "aplCode": "pages-with-large-svgs",
+        "status": "OK",
+        "text": "All pages have inline SVGs smaller than 5120 bytes"
+      },
+      {
+        "aplCode": "pages-with-duplicated-svgs",
+        "status": "OK",
+        "text": "All pages have inline SVGs with less than 5 duplicates"
+      },
+      {
+        "aplCode": "pages-with-invalid-svgs",
+        "status": "OK",
+        "text": "All pages have valid or none inline SVGs"
+      },
+      {
+        "aplCode": "pages-with-multiple-h1",
+        "status": "OK",
+        "text": "All pages without multiple <h1> headings"
+      },
+      {
+        "aplCode": "pages-without-h1",
+        "status": "OK",
+        "text": "All pages have <h1> heading"
+      },
+      {
+        "aplCode": "pages-with-skipped-heading-levels",
+        "status": "OK",
+        "text": "All pages have heading structure without skipped levels"
+      },
+      {
+        "aplCode": "pages-with-deep-dom",
+        "status": "OK",
+        "text": "All pages have DOM depth less than 30"
+      },
+      {
+        "aplCode": "pages-with-non-clickable-phone-numbers",
+        "status": "OK",
+        "text": "All pages have clickable (interactive) phone numbers"
+      },
+      {
+        "aplCode": "pages-with-invalid-html",
+        "status": "OK",
+        "text": "No HTML structural issues found"
+      },
+      {
+        "aplCode": "pages-without-image-alt-attributes",
+        "status": "OK",
+        "text": "All pages have image alt attributes"
+      },
+      {
+        "aplCode": "pages-without-form-labels",
+        "status": "OK",
+        "text": "All pages have form labels"
+      },
+      {
+        "aplCode": "pages-without-aria-labels",
+        "status": "OK",
+        "text": "All links/buttons have an accessible name"
+      },
+      {
+        "aplCode": "pages-without-lang",
+        "status": "OK",
+        "text": "All pages have lang attribute"
+      },
+      {
+        "aplCode": "pages-weight-exceeded",
+        "status": "OK",
+        "text": "All pages are within the page-weight budget"
+      },
+      {
+        "aplCode": "dns-ipv4",
+        "status": "OK",
+        "text": "DNS IPv4 OK: domain json-format.com resolved to 52.85.132.94, 52.85.132.84, 52.85.132.49, 52.85.132.15 (DNS server: 127.0.0.53)"
+      },
+      {
+        "aplCode": "export-to-html",
+        "status": "INFO",
+        "text": "HTML report saved to '/opt/crawler-stack/data/html/ondemand/json-format.com-06d285e7.html' and took 0 ms"
+      }
+    ]
+  },
+  "tables": {
+    "404": {
+      "aplCode": "404",
+      "columns": {
+        "sourceUqId": {
+          "aplCode": "sourceUqId",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Found at URL",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 61
+        },
+        "statusCode": {
+          "aplCode": "statusCode",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Status",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "url": {
+          "aplCode": "url",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "URL 404",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 61
+        }
+      },
+      "position": "before-url-table",
+      "rows": [],
+      "title": "404 URLs"
+    },
+    "accessibility": {
+      "aplCode": "accessibility",
+      "columns": {
+        "analysisName": {
+          "aplCode": "analysisName",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Analysis name",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "critical": {
+          "aplCode": "critical",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Critical",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 8
+        },
+        "notice": {
+          "aplCode": "notice",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Notice",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "ok": {
+          "aplCode": "ok",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "OK",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 5
+        },
+        "warning": {
+          "aplCode": "warning",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Warning",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 7
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "analysisName": "Missing html lang attribute",
+          "critical": "0",
+          "notice": "0",
+          "ok": "1",
+          "warning": "0"
+        },
+        {
+          "analysisName": "Missing main landmark",
+          "critical": "0",
+          "notice": "0",
+          "ok": "0",
+          "warning": "1"
+        },
+        {
+          "analysisName": "HTML structural issues",
+          "critical": "0",
+          "notice": "0",
+          "ok": "1",
+          "warning": "0"
+        }
+      ],
+      "title": "Accessibility"
+    },
+    "analysis-stats": {
+      "aplCode": "analysis-stats",
+      "columns": {
+        "classAndMethod": {
+          "aplCode": "classAndMethod",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Class::method",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "execCount": {
+          "aplCode": "execCount",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Exec count",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "execTime": {
+          "aplCode": "execTime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Exec time",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 9
+        }
+      },
+      "position": "after-url-table",
+      "rows": [
+        {
+          "classAndMethod": "SslTlsAnalyzer::getTLSandSSLCertificateInfo",
+          "execCount": "1",
+          "execTime": "0.070009839",
+          "execTimeFormatted": "70 ms"
+        },
+        {
+          "classAndMethod": "BestPracticeAnalyzer::checkNonClickablePhoneNumbers",
+          "execCount": "1",
+          "execTime": "0.001845807",
+          "execTimeFormatted": "1 ms"
+        },
+        {
+          "classAndMethod": "SecurityAnalyzer::checkHtmlSecurity",
+          "execCount": "1",
+          "execTime": "0.001000444",
+          "execTimeFormatted": "1 ms"
+        },
+        {
+          "classAndMethod": "BestPracticeAnalyzer::checkInlineSvg",
+          "execCount": "1",
+          "execTime": "0.000272561",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "SeoAndOpenGraphAnalyzer::analyzeHeadings",
+          "execCount": "1",
+          "execTime": "0.000255841",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "BestPracticeAnalyzer::checkMissingQuotesOnAttributes",
+          "execCount": "1",
+          "execTime": "0.000200041",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "BestPracticeAnalyzer::checkMaxDOMDepth",
+          "execCount": "1",
+          "execTime": "0.000127",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "BestPracticeAnalyzer::checkHeadingStructure",
+          "execCount": "1",
+          "execTime": "0.000111081",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "SeoAndOpenGraphAnalyzer::analyzeSeo",
+          "execCount": "1",
+          "execTime": "0.00008692",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "SeoAndOpenGraphAnalyzer::analyzeOpenGraph",
+          "execCount": "1",
+          "execTime": "0.00004348",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "SecurityAnalyzer::checkHeaders",
+          "execCount": "1",
+          "execTime": "0.000022761",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "AccessibilityAnalyzer::checkMissingLabels",
+          "execCount": "1",
+          "execTime": "0.00001476",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "AccessibilityAnalyzer::checkImageAltAttributes",
+          "execCount": "1",
+          "execTime": "0.000014401",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "AccessibilityAnalyzer::checkHtmlStructure",
+          "execCount": "1",
+          "execTime": "0.0000142",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "AccessibilityAnalyzer::checkMissingRoles",
+          "execCount": "1",
+          "execTime": "0.00001",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "AccessibilityAnalyzer::checkMissingAriaLabels",
+          "execCount": "1",
+          "execTime": "0.00000376",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "AccessibilityAnalyzer::checkMissingLang",
+          "execCount": "1",
+          "execTime": "0.00000324",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "BestPracticeAnalyzer::checkTitleUniqueness",
+          "execCount": "1",
+          "execTime": "0.00000228",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "BestPracticeAnalyzer::checkMetaDescriptionUniqueness",
+          "execCount": "1",
+          "execTime": "0.00000216",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "SeoAndOpenGraphAnalyzer::emitSeoQualityFindings",
+          "execCount": "1",
+          "execTime": "0.00000212",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "BestPracticeAnalyzer::checkBrotliSupport",
+          "execCount": "1",
+          "execTime": "0.00000212",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "BestPracticeAnalyzer::checkWebpSupport",
+          "execCount": "1",
+          "execTime": "0.00000164",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "BestPracticeAnalyzer::checkAvifSupport",
+          "execCount": "1",
+          "execTime": "0.000001",
+          "execTimeFormatted": "0 ms"
+        }
+      ],
+      "title": "Analysis stats"
+    },
+    "best-practices": {
+      "aplCode": "best-practices",
+      "columns": {
+        "analysisName": {
+          "aplCode": "analysisName",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Analysis name",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "critical": {
+          "aplCode": "critical",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Critical",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 8
+        },
+        "notice": {
+          "aplCode": "notice",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Notice",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "ok": {
+          "aplCode": "ok",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "OK",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 5
+        },
+        "warning": {
+          "aplCode": "warning",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Warning",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 7
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "analysisName": "Heading structure",
+          "critical": "0",
+          "notice": "1",
+          "ok": "0",
+          "warning": "0"
+        },
+        {
+          "analysisName": "DOM depth",
+          "critical": "0",
+          "notice": "0",
+          "ok": "1",
+          "warning": "0"
+        },
+        {
+          "analysisName": "Title uniqueness",
+          "critical": "0",
+          "notice": "0",
+          "ok": "1",
+          "warning": "0"
+        },
+        {
+          "analysisName": "Description uniqueness",
+          "critical": "0",
+          "notice": "0",
+          "ok": "1",
+          "warning": "0"
+        },
+        {
+          "analysisName": "Brotli support",
+          "critical": "0",
+          "notice": "0",
+          "ok": "0",
+          "warning": "1"
+        },
+        {
+          "analysisName": "WebP support",
+          "critical": "0",
+          "notice": "0",
+          "ok": "0",
+          "warning": "1"
+        },
+        {
+          "analysisName": "AVIF support",
+          "critical": "0",
+          "notice": "0",
+          "ok": "0",
+          "warning": "1"
+        }
+      ],
+      "title": "Best practices"
+    },
+    "caching-per-content-type": {
+      "aplCode": "caching-per-content-type",
+      "columns": {
+        "avgLifetime": {
+          "aplCode": "avgLifetime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "AVG lifetime",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        },
+        "cacheType": {
+          "aplCode": "cacheType",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Cache type",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 12
+        },
+        "contentType": {
+          "aplCode": "contentType",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Content type",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 12
+        },
+        "count": {
+          "aplCode": "count",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "URLs",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 5
+        },
+        "maxLifetime": {
+          "aplCode": "maxLifetime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "MAX lifetime",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        },
+        "minLifetime": {
+          "aplCode": "minLifetime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "MIN lifetime",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "avgLifetime": "0",
+          "cacheType": "Cache-Control + ETag + Last-Modified",
+          "contentType": "JS",
+          "count": "2",
+          "maxLifetime": "0",
+          "minLifetime": "0"
+        },
+        {
+          "avgLifetime": "0",
+          "cacheType": "Cache-Control + ETag + Last-Modified",
+          "contentType": "HTML",
+          "count": "1",
+          "maxLifetime": "0",
+          "minLifetime": "0"
+        },
+        {
+          "avgLifetime": "0",
+          "cacheType": "Cache-Control + ETag + Last-Modified",
+          "contentType": "CSS",
+          "count": "1",
+          "maxLifetime": "0",
+          "minLifetime": "0"
+        },
+        {
+          "avgLifetime": "0",
+          "cacheType": "Cache-Control + ETag + Last-Modified",
+          "contentType": "Image",
+          "count": "1",
+          "maxLifetime": "0",
+          "minLifetime": "0"
+        }
+      ],
+      "title": "HTTP Caching by content type (only from crawlable domains)"
+    },
+    "caching-per-domain": {
+      "aplCode": "caching-per-domain",
+      "columns": {
+        "avgLifetime": {
+          "aplCode": "avgLifetime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "AVG lifetime",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        },
+        "cacheType": {
+          "aplCode": "cacheType",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Cache type",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 12
+        },
+        "count": {
+          "aplCode": "count",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "URLs",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 5
+        },
+        "domain": {
+          "aplCode": "domain",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Domain",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 20
+        },
+        "maxLifetime": {
+          "aplCode": "maxLifetime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "MAX lifetime",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        },
+        "minLifetime": {
+          "aplCode": "minLifetime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "MIN lifetime",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "avgLifetime": "0",
+          "cacheType": "Cache-Control + ETag + Last-Modified",
+          "count": "5",
+          "domain": "json-format.com",
+          "maxLifetime": "0",
+          "minLifetime": "0"
+        }
+      ],
+      "title": "HTTP Caching by domain"
+    },
+    "caching-per-domain-and-content-type": {
+      "aplCode": "caching-per-domain-and-content-type",
+      "columns": {
+        "avgLifetime": {
+          "aplCode": "avgLifetime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "AVG lifetime",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        },
+        "cacheType": {
+          "aplCode": "cacheType",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Cache type",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 12
+        },
+        "contentType": {
+          "aplCode": "contentType",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Content type",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 12
+        },
+        "count": {
+          "aplCode": "count",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "URLs",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 5
+        },
+        "domain": {
+          "aplCode": "domain",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Domain",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 20
+        },
+        "maxLifetime": {
+          "aplCode": "maxLifetime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "MAX lifetime",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        },
+        "minLifetime": {
+          "aplCode": "minLifetime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "MIN lifetime",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "avgLifetime": "0",
+          "cacheType": "Cache-Control + ETag + Last-Modified",
+          "contentType": "JS",
+          "count": "2",
+          "domain": "json-format.com",
+          "maxLifetime": "0",
+          "minLifetime": "0"
+        },
+        {
+          "avgLifetime": "0",
+          "cacheType": "Cache-Control + ETag + Last-Modified",
+          "contentType": "HTML",
+          "count": "1",
+          "domain": "json-format.com",
+          "maxLifetime": "0",
+          "minLifetime": "0"
+        },
+        {
+          "avgLifetime": "0",
+          "cacheType": "Cache-Control + ETag + Last-Modified",
+          "contentType": "CSS",
+          "count": "1",
+          "domain": "json-format.com",
+          "maxLifetime": "0",
+          "minLifetime": "0"
+        },
+        {
+          "avgLifetime": "0",
+          "cacheType": "Cache-Control + ETag + Last-Modified",
+          "contentType": "Image",
+          "count": "1",
+          "domain": "json-format.com",
+          "maxLifetime": "0",
+          "minLifetime": "0"
+        }
+      ],
+      "title": "HTTP Caching by domain and content type"
+    },
+    "certificate-info": {
+      "aplCode": "certificate-info",
+      "columns": {
+        "info": {
+          "aplCode": "info",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Info",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "value": {
+          "aplCode": "value",
+          "escapeOutputHtml": false,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Text",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 108
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "info": "Issuer",
+          "value": "C = US, O = Amazon, CN = Amazon RSA 2048 M04"
+        },
+        {
+          "info": "Subject",
+          "value": "CN = *.json-format.com"
+        },
+        {
+          "info": "Subject Alternative Names",
+          "value": "*.json-format.com, json-format.com"
+        },
+        {
+          "info": "Valid from",
+          "value": "Sep  3 00:00:00 2026 GMT (VALID already 104 day(s))"
+        },
+        {
+          "info": "Valid to",
+          "value": "Mar 19 23:59:59 2027 GMT (VALID still for 94 day(s))"
+        },
+        {
+          "info": "Serial number",
+          "value": "02:98:cc:34:b0:71:4f:be:09:3f:bd:f2:db:9e:10:b0"
+        },
+        {
+          "info": "Signature algorithm",
+          "value": "sha256WithRSAEncryption"
+        },
+        {
+          "info": "Public key",
+          "value": "RSA 2048 bits"
+        },
+        {
+          "info": "SHA-256 fingerprint",
+          "value": "2D:C2:80:09:09:4B:6E:84:D9:82:DE:60:A3:13:CA:95:1F:42:EF:E9:84:4A:FE:77:34:8C:E7:6C:CC:A4:88:89"
+        },
+        {
+          "info": "Supported protocols",
+          "value": "TLSv1.2, TLSv1.3"
+        },
+        {
+          "info": "Trust",
+          "value": "Trusted by system CA store"
+        }
+      ],
+      "title": "SSL/TLS info"
+    },
+    "content-processors-stats": {
+      "aplCode": "content-processors-stats",
+      "columns": {
+        "classAndMethod": {
+          "aplCode": "classAndMethod",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Class::method",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "execCount": {
+          "aplCode": "execCount",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Exec count",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "execTime": {
+          "aplCode": "execTime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Exec time",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 9
+        }
+      },
+      "position": "after-url-table",
+      "rows": [
+        {
+          "classAndMethod": "JavaScriptProcessor::findUrls",
+          "execCount": "3",
+          "execTime": "0.010210801",
+          "execTimeFormatted": "10 ms"
+        },
+        {
+          "classAndMethod": "NextJsProcessor::applyContentChangesBeforeUrlParsing",
+          "execCount": "4",
+          "execTime": "0.009140516",
+          "execTimeFormatted": "9 ms"
+        },
+        {
+          "classAndMethod": "HtmlProcessor::findUrls",
+          "execCount": "1",
+          "execTime": "0.004688458",
+          "execTimeFormatted": "4 ms"
+        },
+        {
+          "classAndMethod": "AstroProcessor::findUrls",
+          "execCount": "3",
+          "execTime": "0.000263601",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "CssProcessor::findUrls",
+          "execCount": "2",
+          "execTime": "0.000168081",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "NextJsProcessor::findUrls",
+          "execCount": "4",
+          "execTime": "0.0000018400000000000002",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "AstroProcessor::applyContentChangesBeforeUrlParsing",
+          "execCount": "3",
+          "execTime": "0.00000144",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "JavaScriptProcessor::applyContentChangesBeforeUrlParsing",
+          "execCount": "3",
+          "execTime": "0.00000076",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "CssProcessor::applyContentChangesBeforeUrlParsing",
+          "execCount": "2",
+          "execTime": "0.00000043999999999999997",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "HtmlProcessor::applyContentChangesBeforeUrlParsing",
+          "execCount": "1",
+          "execTime": "0.00000004",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "SvelteProcessor::findUrls",
+          "execCount": "1",
+          "execTime": "0.00000004",
+          "execTimeFormatted": "0 ms"
+        },
+        {
+          "classAndMethod": "SvelteProcessor::applyContentChangesBeforeUrlParsing",
+          "execCount": "1",
+          "execTime": "0.00000004",
+          "execTimeFormatted": "0 ms"
+        }
+      ],
+      "title": "Content processor stats"
+    },
+    "content-types": {
+      "aplCode": "content-types",
+      "columns": {
+        "avgTime": {
+          "aplCode": "avgTime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Avg time",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 8
+        },
+        "contentType": {
+          "aplCode": "contentType",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Content type",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 12
+        },
+        "count": {
+          "aplCode": "count",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "URLs",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 5
+        },
+        "status20x": {
+          "aplCode": "status20x",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Status 20x",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        },
+        "totalSize": {
+          "aplCode": "totalSize",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Total size",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        },
+        "totalTime": {
+          "aplCode": "totalTime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Total time",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "avgTime": "0.0149",
+          "contentType": "JS",
+          "count": "2",
+          "status20x": "2",
+          "totalSize": "1666145",
+          "totalTime": "0.0298"
+        },
+        {
+          "avgTime": "0.0042",
+          "contentType": "HTML",
+          "count": "1",
+          "status20x": "1",
+          "totalSize": "3937",
+          "totalTime": "0.0042"
+        },
+        {
+          "avgTime": "0.0095",
+          "contentType": "Image",
+          "count": "1",
+          "status20x": "1",
+          "totalSize": "179447",
+          "totalTime": "0.0095"
+        },
+        {
+          "avgTime": "0.0048",
+          "contentType": "CSS",
+          "count": "1",
+          "status20x": "1",
+          "totalSize": "65130",
+          "totalTime": "0.0048"
+        }
+      ],
+      "title": "Content types"
+    },
+    "content-types-raw": {
+      "aplCode": "content-types-raw",
+      "columns": {
+        "avgTime": {
+          "aplCode": "avgTime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Avg time",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 8
+        },
+        "contentType": {
+          "aplCode": "contentType",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Content type",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 26
+        },
+        "count": {
+          "aplCode": "count",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "URLs",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 5
+        },
+        "status20x": {
+          "aplCode": "status20x",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Status 20x",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        },
+        "totalSize": {
+          "aplCode": "totalSize",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Total size",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        },
+        "totalTime": {
+          "aplCode": "totalTime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Total time",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "avgTime": "0.0149",
+          "contentType": "text/javascript",
+          "count": "2",
+          "status20x": "2",
+          "totalSize": "1666145",
+          "totalTime": "0.0298"
+        },
+        {
+          "avgTime": "0.0095",
+          "contentType": "image/x-icon",
+          "count": "1",
+          "status20x": "1",
+          "totalSize": "179447",
+          "totalTime": "0.0095"
+        },
+        {
+          "avgTime": "0.0042",
+          "contentType": "text/html",
+          "count": "1",
+          "status20x": "1",
+          "totalSize": "3937",
+          "totalTime": "0.0042"
+        },
+        {
+          "avgTime": "0.0048",
+          "contentType": "text/css",
+          "count": "1",
+          "status20x": "1",
+          "totalSize": "65130",
+          "totalTime": "0.0048"
+        }
+      ],
+      "title": "Content types (MIME types)"
+    },
+    "dns": {
+      "aplCode": "dns",
+      "columns": {
+        "info": {
+          "aplCode": "info",
+          "escapeOutputHtml": false,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "DNS resolving tree",
+          "nonBreakingSpaces": true,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 70
+        }
+      },
+      "position": "after-url-table",
+      "rows": [
+        {
+          "info": "json-format.com"
+        },
+        {
+          "info": "  IPv4: 52.85.132.94"
+        },
+        {
+          "info": "  IPv4: 52.85.132.84"
+        },
+        {
+          "info": "  IPv4: 52.85.132.49"
+        },
+        {
+          "info": "  IPv4: 52.85.132.15"
+        },
+        {
+          "info": ""
+        },
+        {
+          "info": "DNS server: 127.0.0.53"
+        }
+      ],
+      "title": "DNS info"
+    },
+    "external-urls": {
+      "aplCode": "external-urls",
+      "columns": {
+        "count": {
+          "aplCode": "count",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Pages",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 5
+        },
+        "foundOn": {
+          "aplCode": "foundOn",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Found on URL (max 5)",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 60
+        },
+        "url": {
+          "aplCode": "url",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "External URL",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 60
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "count": "1",
+          "foundOn": "https://json-format.com/",
+          "url": "https://cmp.gatekeeperconsent.com/min.js"
+        },
+        {
+          "count": "1",
+          "foundOn": "https://json-format.com/",
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5120645024206575"
+        },
+        {
+          "count": "1",
+          "foundOn": "https://json-format.com/",
+          "url": "https://the.gatekeeperconsent.com/cmp.min.js"
+        },
+        {
+          "count": "1",
+          "foundOn": "https://json-format.com/",
+          "url": "https://unpkg.com/format-to-json@3.0.3/fmt2json.min.js"
+        },
+        {
+          "count": "1",
+          "foundOn": "https://json-format.com/",
+          "url": "https://www.clarity.ms/tag/"
+        },
+        {
+          "count": "1",
+          "foundOn": "https://json-format.com/",
+          "url": "https://www.ezojs.com/ezoic/sa.min.js"
+        },
+        {
+          "count": "1",
+          "foundOn": "https://json-format.com/",
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-TXY85516VM"
+        }
+      ],
+      "title": "External URLs"
+    },
+    "fastest-urls": {
+      "aplCode": "fastest-urls",
+      "columns": {
+        "requestTime": {
+          "aplCode": "requestTime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Time",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "statusCode": {
+          "aplCode": "statusCode",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Status",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "url": {
+          "aplCode": "url",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Fast URL",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 118
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "requestTime": "0.0042",
+          "statusCode": "200",
+          "url": "https://json-format.com/"
+        }
+      ],
+      "title": "TOP fastest URLs"
+    },
+    "headers": {
+      "aplCode": "headers",
+      "columns": {
+        "header": {
+          "aplCode": "header",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Header",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "maxValue": {
+          "aplCode": "maxValue",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Max value",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        },
+        "minValue": {
+          "aplCode": "minValue",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Min value",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 10
+        },
+        "occurrences": {
+          "aplCode": "occurrences",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Occurs",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "uniqueValues": {
+          "aplCode": "uniqueValues",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Unique",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "valuesPreview": {
+          "aplCode": "valuesPreview",
+          "escapeOutputHtml": false,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Values preview",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 48
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "header": "Accept-Ranges",
+          "maxValue": "",
+          "minValue": "",
+          "occurrences": "1",
+          "uniqueValues": "1",
+          "valuesPreview": "bytes"
+        },
+        {
+          "header": "Age",
+          "maxValue": "36.5 day(s)",
+          "minValue": "9.6 day(s)",
+          "occurrences": "5",
+          "uniqueValues": "-",
+          "valuesPreview": "[ignored generic values]"
+        },
+        {
+          "header": "Alt-Svc",
+          "maxValue": "",
+          "minValue": "",
+          "occurrences": "5",
+          "uniqueValues": "1",
+          "valuesPreview": "h3=\":443\"; ma=86400"
+        },
+        {
+          "header": "Cache-Control",
+          "maxValue": "",
+          "minValue": "",
+          "occurrences": "5",
+          "uniqueValues": "1",
+          "valuesPreview": "public, max-age=0, s-maxage=31536000"
+        },
+        {
+          "header": "Content-Length",
+          "maxValue": "175 kB",
+          "minValue": "175 kB",
+          "occurrences": "1",
+          "uniqueValues": "-",
+          "valuesPreview": "[ignored generic values]"
+        },
+        {
+          "header": "Content-Type",
+          "maxValue": "",
+          "minValue": "",
+          "occurrences": "5",
+          "uniqueValues": "4",
+          "valuesPreview": "text/javascript (2) / image/x-icon (1) / text/css (1) / text/html (1)"
+        },
+        {
+          "header": "Date",
+          "maxValue": "2026-12-06",
+          "minValue": "2026-11-09",
+          "occurrences": "5",
+          "uniqueValues": "-",
+          "valuesPreview": "[ignored generic values]"
+        },
+        {
+          "header": "Etag",
+          "maxValue": "",
+          "minValue": "",
+          "occurrences": "5",
+          "uniqueValues": "-",
+          "valuesPreview": "[ignored generic values]"
+        },
+        {
+          "header": "Last-Modified",
+          "maxValue": "2026-03-17",
+          "minValue": "2026-03-17",
+          "occurrences": "5",
+          "uniqueValues": "-",
+          "valuesPreview": "[ignored generic values]"
+        },
+        {
+          "header": "Server",
+          "maxValue": "",
+          "minValue": "",
+          "occurrences": "5",
+          "uniqueValues": "1",
+          "valuesPreview": "AmazonS3"
+        },
+        {
+          "header": "Vary",
+          "maxValue": "",
+          "minValue": "",
+          "occurrences": "4",
+          "uniqueValues": "1",
+          "valuesPreview": "Accept-Encoding"
+        },
+        {
+          "header": "Via",
+          "maxValue": "",
+          "minValue": "",
+          "occurrences": "5",
+          "uniqueValues": "1",
+          "valuesPreview": "1.1 12e8e8192bc8480b6a3f9b169b25ff7a.cloudfront.net (CloudFront)"
+        },
+        {
+          "header": "X-Amz-Cf-Id",
+          "maxValue": "",
+          "minValue": "",
+          "occurrences": "5",
+          "uniqueValues": "5",
+          "valuesPreview": "[see values below]"
+        },
+        {
+          "header": "X-Amz-Cf-Pop",
+          "maxValue": "",
+          "minValue": "",
+          "occurrences": "5",
+          "uniqueValues": "1",
+          "valuesPreview": "PHX52-P3"
+        },
+        {
+          "header": "X-Cache",
+          "maxValue": "",
+          "minValue": "",
+          "occurrences": "5",
+          "uniqueValues": "1",
+          "valuesPreview": "Hit from cloudfront"
+        }
+      ],
+      "title": "HTTP headers"
+    },
+    "headers-values": {
+      "aplCode": "headers-values",
+      "columns": {
+        "header": {
+          "aplCode": "header",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Header",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "occurrences": {
+          "aplCode": "occurrences",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Occurs",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "value": {
+          "aplCode": "value",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Value",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 82
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "header": "Accept-Ranges",
+          "occurrences": "1",
+          "value": "bytes"
+        },
+        {
+          "header": "Alt-Svc",
+          "occurrences": "5",
+          "value": "h3=\":443\"; ma=86400"
+        },
+        {
+          "header": "Cache-Control",
+          "occurrences": "5",
+          "value": "public, max-age=0, s-maxage=31536000"
+        },
+        {
+          "header": "Content-Type",
+          "occurrences": "2",
+          "value": "text/javascript"
+        },
+        {
+          "header": "Content-Type",
+          "occurrences": "1",
+          "value": "image/x-icon"
+        },
+        {
+          "header": "Content-Type",
+          "occurrences": "1",
+          "value": "text/css"
+        },
+        {
+          "header": "Content-Type",
+          "occurrences": "1",
+          "value": "text/html"
+        },
+        {
+          "header": "Server",
+          "occurrences": "5",
+          "value": "AmazonS3"
+        },
+        {
+          "header": "Vary",
+          "occurrences": "4",
+          "value": "Accept-Encoding"
+        },
+        {
+          "header": "Via",
+          "occurrences": "5",
+          "value": "1.1 12e8e8192bc8480b6a3f9b169b25ff7a.cloudfront.net (CloudFront)"
+        },
+        {
+          "header": "X-Amz-Cf-Id",
+          "occurrences": "1",
+          "value": "xPrSlLqWK_STHFVqTWN-RAIHG2EC21y6JMgdahBDKtMCsjShNEzUhg=="
+        },
+        {
+          "header": "X-Amz-Cf-Id",
+          "occurrences": "1",
+          "value": "dLYwoVjEHlqIqmQs82b3TOd2Wds8Ip8ZfC2l-gVfO_Xuk606GCVUsg=="
+        },
+        {
+          "header": "X-Amz-Cf-Id",
+          "occurrences": "1",
+          "value": "TV307YEDftHB7EaCnRnO5hFtYMItZdAO__Mi9kdXkb8_Fo8FPE5iRw=="
+        },
+        {
+          "header": "X-Amz-Cf-Id",
+          "occurrences": "1",
+          "value": "bB8s-dccStZDKKjGjVEtpAYLUgHwSIeBt3f9QjSA_wYSuxBqdfNKTg=="
+        },
+        {
+          "header": "X-Amz-Cf-Id",
+          "occurrences": "1",
+          "value": "f7tiTx4YLXWAJM7HIPjK3LzYEU1vfBh4OLC7q8ajiBU7xFMXIk-dDA=="
+        },
+        {
+          "header": "X-Amz-Cf-Pop",
+          "occurrences": "5",
+          "value": "PHX52-P3"
+        },
+        {
+          "header": "X-Cache",
+          "occurrences": "5",
+          "value": "Hit from cloudfront"
+        }
+      ],
+      "title": "HTTP header values"
+    },
+    "open-graph": {
+      "aplCode": "open-graph",
+      "columns": {
+        "ogDescription": {
+          "aplCode": "ogDescription",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "OG Description",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 10
+        },
+        "ogImage": {
+          "aplCode": "ogImage",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "OG Image",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 18
+        },
+        "ogTitle": {
+          "aplCode": "ogTitle",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "OG Title",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 10
+        },
+        "twitterDescription": {
+          "aplCode": "twitterDescription",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Twitter Description",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 10
+        },
+        "twitterImage": {
+          "aplCode": "twitterImage",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Twitter Image",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 18
+        },
+        "twitterTitle": {
+          "aplCode": "twitterTitle",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Twitter Title",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 10
+        },
+        "urlPathAndQuery": {
+          "aplCode": "urlPathAndQuery",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "URL",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 50
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "ogDescription": "JSON Format is a fast, user-friendly tool to format, validate, and beautify JSON data. Instantly check for errors and ensure clean, optimized JSON code.",
+          "ogImage": "",
+          "ogTitle": "JSON Format : JSON Formatter, JSON Editor Online, JSON To CSV & YAML",
+          "twitterDescription": "JSON Format is a fast, user-friendly tool to format, validate, and beautify JSON data. Instantly check for errors and ensure clean, optimized JSON code.",
+          "twitterImage": "",
+          "twitterTitle": "JSON Format : JSON Formatter, Editor, JSON To CSV & YAML",
+          "urlPathAndQuery": "/"
+        }
+      ],
+      "title": "OpenGraph metadata"
+    },
+    "redirects": {
+      "aplCode": "redirects",
+      "columns": {
+        "sourceUqId": {
+          "aplCode": "sourceUqId",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Found at URL",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 39
+        },
+        "statusCode": {
+          "aplCode": "statusCode",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Status",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "targetUrl": {
+          "aplCode": "targetUrl",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Target URL",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 39
+        },
+        "url": {
+          "aplCode": "url",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Redirected URL",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 39
+        }
+      },
+      "position": "before-url-table",
+      "rows": [],
+      "title": "Redirected URLs"
+    },
+    "security": {
+      "aplCode": "security",
+      "columns": {
+        "critical": {
+          "aplCode": "critical",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Critical",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 8
+        },
+        "header": {
+          "aplCode": "header",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Header",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 26
+        },
+        "notice": {
+          "aplCode": "notice",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Notice",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "ok": {
+          "aplCode": "ok",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "OK",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 5
+        },
+        "recommendation": {
+          "aplCode": "recommendation",
+          "escapeOutputHtml": false,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Recommendation",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 68
+        },
+        "warning": {
+          "aplCode": "warning",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Warning",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 7
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "critical": "1",
+          "header": "Strict-Transport-Security",
+          "highestSeverity": "4",
+          "notice": "0",
+          "ok": "0",
+          "recommendation": "Strict-Transport-Security header is not set. It enforces secure connections and protects against MITM attacks.",
+          "warning": "0"
+        },
+        {
+          "critical": "1",
+          "header": "Content-Security-Policy",
+          "highestSeverity": "4",
+          "notice": "0",
+          "ok": "0",
+          "recommendation": "Content-Security-Policy header is not set. It restricts resources the page can load and prevents XSS attacks.",
+          "warning": "0"
+        },
+        {
+          "critical": "1",
+          "header": "Server",
+          "highestSeverity": "4",
+          "notice": "0",
+          "ok": "0",
+          "recommendation": "Server header is set to 'AmazonS3'. It is better not to reveal the technologies used and especially their versions.",
+          "warning": "0"
+        },
+        {
+          "critical": "0",
+          "header": "X-Frame-Options",
+          "highestSeverity": "3",
+          "notice": "0",
+          "ok": "0",
+          "recommendation": "X-Frame-Options header is not set. It prevents clickjacking attacks when set to 'deny' or 'sameorigin.",
+          "warning": "1"
+        },
+        {
+          "critical": "0",
+          "header": "X-Content-Type-Options",
+          "highestSeverity": "3",
+          "notice": "0",
+          "ok": "0",
+          "recommendation": "X-Content-Type-Options header is not set. It stops MIME type sniffing and mitigates content type attacks.",
+          "warning": "1"
+        },
+        {
+          "critical": "0",
+          "header": "Referrer-Policy",
+          "highestSeverity": "3",
+          "notice": "0",
+          "ok": "0",
+          "recommendation": "Referrer-Policy header is not set. It controls referrer header sharing and enhances privacy and security.",
+          "warning": "1"
+        },
+        {
+          "critical": "0",
+          "header": "Feature-Policy",
+          "highestSeverity": "3",
+          "notice": "0",
+          "ok": "0",
+          "recommendation": "Feature-Policy header is not set. It allows enabling/disabling browser APIs and features for security. Not important if Permissions-Policy is set.",
+          "warning": "1"
+        },
+        {
+          "critical": "0",
+          "header": "Permissions-Policy",
+          "highestSeverity": "3",
+          "notice": "0",
+          "ok": "0",
+          "recommendation": "Permissions-Policy header is not set. It allows enabling/disabling browser APIs and features for security.",
+          "warning": "1"
+        },
+        {
+          "critical": "0",
+          "header": "Cross-Origin-Opener-Policy",
+          "highestSeverity": "2",
+          "notice": "1",
+          "ok": "0",
+          "recommendation": "Cross-Origin-Opener-Policy is not set. 'same-origin' isolates your browsing context from cross-origin popups (mitigates Spectre/XS-Leaks).",
+          "warning": "0"
+        },
+        {
+          "critical": "0",
+          "header": "Cross-Origin-Embedder-Policy",
+          "highestSeverity": "2",
+          "notice": "1",
+          "ok": "0",
+          "recommendation": "Cross-Origin-Embedder-Policy is not set. 'require-corp' enables cross-origin isolation for powerful features.",
+          "warning": "0"
+        },
+        {
+          "critical": "0",
+          "header": "Cross-Origin-Resource-Policy",
+          "highestSeverity": "2",
+          "notice": "1",
+          "ok": "0",
+          "recommendation": "Cross-Origin-Resource-Policy is not set. 'same-origin' or 'same-site' blocks other sites from embedding this resource.",
+          "warning": "0"
+        },
+        {
+          "critical": "0",
+          "header": "X-XSS-Protection",
+          "highestSeverity": "1",
+          "notice": "0",
+          "ok": "1",
+          "recommendation": "",
+          "warning": "0"
+        }
+      ],
+      "title": "Security"
+    },
+    "seo": {
+      "aplCode": "seo",
+      "columns": {
+        "description": {
+          "aplCode": "description",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Description",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 12
+        },
+        "h1": {
+          "aplCode": "h1",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "H1",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 12
+        },
+        "indexing": {
+          "aplCode": "indexing",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Indexing",
+          "nonBreakingSpaces": false,
+          "renderer": {},
+          "truncateIfLonger": false,
+          "width": 20
+        },
+        "keywords": {
+          "aplCode": "keywords",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Keywords",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 12
+        },
+        "title": {
+          "aplCode": "title",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Title",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 12
+        },
+        "urlPathAndQuery": {
+          "aplCode": "urlPathAndQuery",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "URL",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 50
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "deniedByRobotsTxt": "false",
+          "description": "JSON Format is a fast, user-friendly tool to format, validate, and beautify JSON data. Instantly check for errors and ensure clean, optimized JSON code.",
+          "h1": "",
+          "indexing": "",
+          "keywords": "json viewer, json formatter, json validator, json editor, json beautifier, json checker, json parser",
+          "robotsIndex": "1",
+          "title": "JSON Format : JSON Formatter, Editor, JSON To CSV & YAML",
+          "urlPathAndQuery": "/"
+        }
+      ],
+      "title": "SEO metadata"
+    },
+    "seo-headings": {
+      "aplCode": "seo-headings",
+      "columns": {
+        "headings": {
+          "aplCode": "headings",
+          "escapeOutputHtml": false,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Heading structure",
+          "nonBreakingSpaces": false,
+          "renderer": {},
+          "truncateIfLonger": true,
+          "width": 84
+        },
+        "headingsCount": {
+          "aplCode": "headingsCount",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Count",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 5
+        },
+        "headingsErrorsCount": {
+          "aplCode": "headingsErrorsCount",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Errors",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "urlPathAndQuery": {
+          "aplCode": "urlPathAndQuery",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "URL",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 30
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "headings": "",
+          "headingsCount": "0",
+          "headingsErrorsCount": "0",
+          "headingsHtml": "<ul></ul>",
+          "urlPathAndQuery": "/"
+        }
+      ],
+      "title": "Heading structure"
+    },
+    "skipped": {
+      "aplCode": "skipped",
+      "columns": {
+        "reason": {
+          "aplCode": "reason",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Reason",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 18
+        },
+        "sourceAttr": {
+          "aplCode": "sourceAttr",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Source",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 19
+        },
+        "sourceUqId": {
+          "aplCode": "sourceUqId",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Found at URL",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 60
+        },
+        "url": {
+          "aplCode": "url",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Skipped URL",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 60
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "reason": "Not allowed host",
+          "sourceAttr": "<script src>",
+          "sourceUqId": "/",
+          "url": "https://cmp.gatekeeperconsent.com/min.js"
+        },
+        {
+          "reason": "Not allowed host",
+          "sourceAttr": "<script src>",
+          "sourceUqId": "/",
+          "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5120645024206575"
+        },
+        {
+          "reason": "Not allowed host",
+          "sourceAttr": "<script src>",
+          "sourceUqId": "/",
+          "url": "https://the.gatekeeperconsent.com/cmp.min.js"
+        },
+        {
+          "reason": "Not allowed host",
+          "sourceAttr": "<script src>",
+          "sourceUqId": "/",
+          "url": "https://unpkg.com/format-to-json@3.0.3/fmt2json.min.js"
+        },
+        {
+          "reason": "Not allowed host",
+          "sourceAttr": "inline <script src>",
+          "sourceUqId": "/",
+          "url": "https://www.clarity.ms/tag/"
+        },
+        {
+          "reason": "Not allowed host",
+          "sourceAttr": "<script src>",
+          "sourceUqId": "/",
+          "url": "https://www.ezojs.com/ezoic/sa.min.js"
+        },
+        {
+          "reason": "Not allowed host",
+          "sourceAttr": "<script src>",
+          "sourceUqId": "/",
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-TXY85516VM"
+        }
+      ],
+      "title": "Skipped URLs"
+    },
+    "skipped-summary": {
+      "aplCode": "skipped-summary",
+      "columns": {
+        "count": {
+          "aplCode": "count",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Unique URLs",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 11
+        },
+        "domain": {
+          "aplCode": "domain",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Domain",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "reason": {
+          "aplCode": "reason",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Reason",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 18
+        }
+      },
+      "position": "before-url-table",
+      "rows": [
+        {
+          "count": "1",
+          "domain": "the.gatekeeperconsent.com",
+          "reason": "Not allowed host"
+        },
+        {
+          "count": "1",
+          "domain": "cmp.gatekeeperconsent.com",
+          "reason": "Not allowed host"
+        },
+        {
+          "count": "1",
+          "domain": "pagead2.googlesyndication.com",
+          "reason": "Not allowed host"
+        },
+        {
+          "count": "1",
+          "domain": "www.googletagmanager.com",
+          "reason": "Not allowed host"
+        },
+        {
+          "count": "1",
+          "domain": "www.clarity.ms",
+          "reason": "Not allowed host"
+        },
+        {
+          "count": "1",
+          "domain": "unpkg.com",
+          "reason": "Not allowed host"
+        },
+        {
+          "count": "1",
+          "domain": "www.ezojs.com",
+          "reason": "Not allowed host"
+        }
+      ],
+      "title": "Skipped URLs Summary"
+    },
+    "slowest-urls": {
+      "aplCode": "slowest-urls",
+      "columns": {
+        "requestTime": {
+          "aplCode": "requestTime",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Time",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "statusCode": {
+          "aplCode": "statusCode",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Status",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": 6
+        },
+        "url": {
+          "aplCode": "url",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": true,
+          "getDataValueCallback": null,
+          "name": "Slow URL",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": true,
+          "width": 113
+        }
+      },
+      "position": "before-url-table",
+      "rows": [],
+      "title": "TOP slowest URLs"
+    },
+    "source-domains": {
+      "aplCode": "source-domains",
+      "columns": {
+        "CSS": {
+          "aplCode": "CSS",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "CSS",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "HTML": {
+          "aplCode": "HTML",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "HTML",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "Image": {
+          "aplCode": "Image",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Image",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "JS": {
+          "aplCode": "JS",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "JS",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "domain": {
+          "aplCode": "domain",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": null,
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Domain",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        },
+        "totals": {
+          "aplCode": "totals",
+          "escapeOutputHtml": true,
+          "forcedDataType": null,
+          "formatter": {},
+          "formatterWillChangeValueLength": false,
+          "getDataValueCallback": null,
+          "name": "Totals",
+          "nonBreakingSpaces": false,
+          "renderer": null,
+          "truncateIfLonger": false,
+          "width": -1
+        }
+      },
+      "position": "after-url-table",
+      "rows": [
+        {
+          "Audio": "",
+          "CSS": "1/64kB/4ms",
+          "Document": "",
+          "Font": "",
+          "HTML": "1/4kB/4ms",
+          "Image": "1/175kB/9ms",
+          "JS": "2/2MB/29ms",
+          "JSON": "",
+          "Other": "",
+          "Redirect": "",
+          "Video": "",
+          "XML": "",
+          "domain": "json-format.com",
+          "totalCount": "5",
+          "totals": "5/2MB/48ms"
+        }
+      ],
+      "title": "Source domains"
+    }
+  }
+}

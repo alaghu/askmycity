@@ -1,0 +1,22 @@
+services:
+  metabase:
+    image: metabase/metabase:latest
+    restart: always
+    ports:
+      - "3000:3000"
+    volumes:
+      - /opt/crawler-stack/data:/data
+      - /opt/crawler-stack/metabase:/metabase-data
+    environment:
+      MB_DB_FILE: /metabase-data/metabase.db
+  caddy:
+    image: caddy:alpine
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - /opt/crawler-stack/Caddyfile:/etc/caddy/Caddyfile
+      - /opt/crawler-stack/data/html:/srv/html

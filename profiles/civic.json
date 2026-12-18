@@ -1,0 +1,50 @@
+{
+  "vertical": "civic",
+  "cohort_name": "Greater LA Municipal Cohort (50 Cities)",
+  "domains_file": "/opt/crawler-stack/domains_civic_la.txt",
+  "parquet_partition": "/opt/crawler-stack/data/parquet/vertical=civic",
+  "zone_weights": {
+    "title": 5.0,
+    "h1": 4.0,
+    "meta": 3.0,
+    "h2": 2.0,
+    "url": 1.5,
+    "body": 1.0
+  },
+  "stop_words": [
+    "agenda center",
+    "equal opportunity employer",
+    "mayor and city council",
+    "municode",
+    "agenda",
+    "center",
+    "equal",
+    "opportunity",
+    "employer",
+    "mayor",
+    "city",
+    "council",
+    "municipal",
+    "department",
+    "click",
+    "here",
+    "home",
+    "contact",
+    "us",
+    "privacy",
+    "policy",
+    "accessibility",
+    "site",
+    "map",
+    "skip",
+    "content",
+    "government",
+    "official",
+    "website"
+  ],
+  "thresholds": {
+    "target_reading_grade": 8.0,
+    "max_crawl_urls_per_city": 120,
+    "max_crawl_depth": 3
+  }
+}

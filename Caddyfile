@@ -1,0 +1,13 @@
+askmycity.duckdns.org {
+    handle_path /reports/* {
+        root * /srv/html/ondemand
+        file_server
+    }
+    handle_path /weekly/* {
+        root * /srv/html
+        file_server
+    }
+    handle {
+        reverse_proxy host.docker.internal:8000
+    }
+}
