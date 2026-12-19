@@ -139,14 +139,21 @@ export default function HomePage() {
         code: token?.code || deriveCode(cityName),
         primary: token?.primary || "#1e3a8a",
         accent: token?.accent || "#f59e0b",
-        hasElectric,
-        electric,
+        provider_name: electric?.provider_name ?? null,
+        est_350_kwh: electricRow?.est_350_kwh != null ? Number(electricRow.est_350_kwh) : null,
+        est_650_kwh: electricRow?.est_650_kwh != null ? Number(electricRow.est_650_kwh) : null,
+        est_1200_kwh: electricRow?.est_1200_kwh != null ? Number(electricRow.est_1200_kwh) : null,
+        cc_fee_note: electric?.cc_fee_note ?? null,
+        payment_url: electric?.payment_url ?? null,
+        rate_url: (electricRow?.rate_url as string | null) ?? null,
+        pay_link_status: (electricRow?.pay_link_status as string | null) ?? null,
+        rate_link_status: (electricRow?.rate_link_status as string | null) ?? null,
       };
     })
     .sort((a, b) => {
       // Cities with live electric costs/rates first, then alphabetical
-      const aHasBill = a.electric?.mid_bill != null || a.electric?.avg_cents_kwh != null ? 2 : a.hasElectric ? 1 : 0;
-      const bHasBill = b.electric?.mid_bill != null || b.electric?.avg_cents_kwh != null ? 2 : b.hasElectric ? 1 : 0;
+      const aHasBill = a.est_650_kwh != null || a.est_350_kwh != null || a.est_1200_kwh != null ? 2 : a.provider_name ? 1 : 0;
+      const bHasBill = b.est_650_kwh != null || b.est_350_kwh != null || b.est_1200_kwh != null ? 2 : b.provider_name ? 1 : 0;
       if (aHasBill !== bHasBill) return bHasBill - aHasBill;
       return a.cityName.localeCompare(b.cityName);
     });

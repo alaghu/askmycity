@@ -3,16 +3,12 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 
-export interface ElectricCostInfo {
-  provider_name: string | null;
-  rate_summary: string | null;
-  low_bill: number | null;
-  mid_bill: number | null;
-  high_bill: number | null;
-  avg_cents_kwh: number | null;
-  accepts_credit_card: string | null;
-  cc_fee_note: string | null;
-  payment_url: string | null;
+export interface CityCardUtility {
+  utility_type: string;
+  slug: string;
+  label: string;
+  icon: string;
+  cls: string;
 }
 
 export interface CityCardData {
@@ -22,212 +18,238 @@ export interface CityCardData {
   code: string;
   primary: string;
   accent: string;
-  hasElectric: boolean;
-  electric: ElectricCostInfo | null;
+  provider_name?: string | null;
+  est_350_kwh?: number | null;
+  est_650_kwh?: number | null;
+  est_1200_kwh?: number | null;
+  payment_url?: string | null;
+  utilities?: CityCardUtility[];
 }
 
-type Tier = "low" | "mid" | "high";
+type TierKey = "350" | "650" | "1200";
 
-const TIERS: { key: Tier; label: string; kwh: string }[] = [
-  { key: "low", label: "Low Usage", kwh: "350 kWh/mo" },
-  { key: "mid", label: "Avg Home", kwh: "650 kWh/mo" },
-  { key: "high", label: "High Usage", kwh: "1,200 kWh/mo" },
+const TIERS: { key: TierKey; label: string; sub: string }[] = [
+  { key: "350", label: "Low Usage", sub: "350 kWh/mo" },
+  { key: "650", label: "Avg Home", sub: "650 kWh/mo" },
+  { key: "1200", label: "High Usage", sub: "1,200 kWh/mo" },
 ];
 
-function formatMoney(val: number | null | undefined): string {
-  if (val == null || Number.isNaN(Number(val))) return "—";
-  return `$${Number(val).toFixed(0)}`;
+function getTierBill(c: CityCardData, tier: TierKey): number | null {
+  if (tier === "350") return c.est_350_kwh ?? null;
+  if (tier === "650") return c.est_650_kwh ?? null;
+  return c.est_1200_kwh ?? null;
 }
 
 export default function CityGridClient({ cities }: { cities: CityCardData[] }) {
   const [query, setQuery] = useState("");
-  const [tier, setTier] = useState<Tier>("mid");
-  const [onlyWithRates, setOnlyWithRates] = useState(false);
+  const [tier, setTier] = useState<TierKey>("650");
+  const [liveOnly, setLiveOnly] = useState(false);
+
+  const stats = useMemo(() => {
+    const withRates = cities
+      .map((c) => ({ city: c, bill: getTierBill(c, tier) }))
+      .filter((x): x is { city: CityCardData; bill: number } => x.bill != null && x.bill > 0)
+      .sort((a, b) => a.bill - b.bill);
+    if (withRates.length === 0) return null;
+    const cheapest = withRates[0];
+    const priciest = withRates[withRates.length - 1];
+    return {
+      cheapest,
+      priciest,
+      diff: priciest.bill - cheapest.bill,
+    };
+  }, [cities, tier]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return cities.filter((c) => {
-      if (onlyWithRates && !c.electric && !c.hasElectric) return false;
+      const bill = getTierBill(c, tier);
+      if (liveOnly && bill == null) return false;
       if (!q) return true;
       return (
         c.cityName.toLowerCase().includes(q) ||
         c.domain.toLowerCase().includes(q) ||
-        (c.electric?.provider_name || "").toLowerCase().includes(q)
+        (c.provider_name || "").toLowerCase().includes(q)
       );
     });
-  }, [cities, query, onlyWithRates]);
+  }, [cities, query, tier, liveOnly]);
 
   return (
     <div className="space-y-6">
-      {/* Search & Usage Tier Controls */}
-      <div className="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5 shadow-sm space-y-4">
-        <div className="flex flex-col sm:flex-row gap-3">
-          <div className="relative flex-1">
-            <input
-              type="search"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search city or electric provider (e.g., Burbank, LADWP, Glendale)..."
-              className="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-blue-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-100"
-            />
+      {/* Hairline Control Panel */}
+      <div className="rounded-xl bg-[#1D3A2E] border border-[#EFECE1]/25 overflow-hidden">
+        {/* Cheapest vs. Most Expensive Strip */}
+        {stats && (
+          <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#EFECE1]/20 border-b border-[#EFECE1]/20">
+            <div className="p-4 sm:p-5">
+              <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#A7B8AE]">
+                Lowest Est. Bill ({tier} kWh)
+              </div>
+              <div className="mt-1 flex items-baseline gap-2">
+                <span className="font-serif text-3xl font-normal tracking-tight text-[#EFECE1]">
+                  ${Math.round(stats.cheapest.bill)}/mo
+                </span>
+                <span className="text-xs text-[#D9C9A3]">
+                  {stats.cheapest.city.cityName}
+                </span>
+              </div>
+            </div>
+            <div className="p-4 sm:p-5">
+              <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#A7B8AE]">
+                Highest Est. Bill ({tier} kWh)
+              </div>
+              <div className="mt-1 flex items-baseline gap-2">
+                <span className="font-serif text-3xl font-normal tracking-tight text-[#EFECE1]">
+                  ${Math.round(stats.priciest.bill)}/mo
+                </span>
+                <span className="text-xs text-[#A7B8AE]">
+                  {stats.priciest.city.cityName}
+                </span>
+              </div>
+            </div>
+            <div className="p-4 sm:p-5">
+              <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#A7B8AE]">
+                Monthly Spread
+              </div>
+              <div className="mt-1 flex items-baseline gap-2">
+                <span className="font-serif text-3xl font-normal tracking-tight text-[#D9C9A3]">
+                  ${Math.round(stats.diff)}/mo
+                </span>
+                <span className="text-xs text-[#A7B8AE]">
+                  (${Math.round(stats.diff * 12).toLocaleString()}/yr gap)
+                </span>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Search & Usage Tier Switcher */}
+        <div className="p-4 sm:p-5 space-y-4">
+          <div className="flex flex-col lg:flex-row gap-3">
+            <div className="flex flex-1 border border-[#EFECE1]/30 rounded-lg overflow-hidden bg-[#132920]">
+              <input
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Search city or provider (e.g., Burbank, LADWP, SCE)..."
+                className="flex-1 bg-transparent px-4 py-2.5 text-sm text-[#EFECE1] placeholder-[#A7B8AE]/70 focus:outline-none"
+              />
+              {query && (
+                <button
+                  type="button"
+                  onClick={() => setQuery("")}
+                  className="px-3 text-xs font-semibold text-[#A7B8AE] hover:text-[#EFECE1]"
+                >
+                  Clear
+                </button>
+              )}
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2 shrink-0">
+              {TIERS.map((t) => {
+                const active = tier === t.key;
+                return (
+                  <button
+                    key={t.key}
+                    type="button"
+                    onClick={() => setTier(t.key)}
+                    className={`px-3.5 py-2 rounded-lg text-xs border transition ${
+                      active
+                        ? "bg-[#EFECE1] text-[#132920] border-[#EFECE1] font-bold"
+                        : "bg-transparent text-[#EFECE1] border-[#EFECE1]/30 hover:bg-[#244739]"
+                    }`}
+                  >
+                    {t.label} <span className={active ? "text-[#132920]/75 font-normal" : "text-[#A7B8AE]"}>({t.sub})</span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
-          <div className="flex items-center gap-1.5 shrink-0" role="group" aria-label="Monthly electricity usage tier">
-            {TIERS.map((t) => (
-              <button
-                key={t.key}
-                type="button"
-                onClick={() => setTier(t.key)}
-                className={`px-3 py-2 rounded-lg text-xs font-bold border transition cursor-pointer ${
-                  tier === t.key
-                    ? "bg-amber-500 text-slate-950 border-amber-600"
-                    : "bg-white text-slate-700 border-slate-300 hover:bg-slate-100"
-                }`}
-              >
-                {t.label}
-                <span className="hidden md:inline font-normal ml-1 opacity-80">({t.kwh})</span>
-              </button>
-            ))}
+          <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-[#EFECE1]/15 text-xs text-[#A7B8AE]">
+            <label className="inline-flex items-center gap-2 cursor-pointer select-none hover:text-[#EFECE1]">
+              <input
+                type="checkbox"
+                checked={liveOnly}
+                onChange={(e) => setLiveOnly(e.target.checked)}
+                className="rounded border-[#EFECE1]/40 bg-[#132920] accent-[#EFECE1]"
+              />
+              Show cities with live electric rates only
+            </label>
+            <span className="uppercase tracking-[0.1em]">
+              Showing <strong className="text-[#EFECE1]">{filtered.length}</strong> of {cities.length} cities
+            </span>
           </div>
-        </div>
-
-        <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 text-xs">
-          <label className="inline-flex items-center gap-2 cursor-pointer font-semibold text-slate-700">
-            <input
-              type="checkbox"
-              checked={onlyWithRates}
-              onChange={(e) => setOnlyWithRates(e.target.checked)}
-              className="w-4 h-4 rounded border-slate-300 text-blue-700 focus:ring-blue-500"
-            />
-            Show cities with live electric rates only
-          </label>
-          <span className="text-slate-500">
-            Showing <strong className="text-slate-800">{filtered.length}</strong> of {cities.length} cities
-          </span>
         </div>
       </div>
 
-      {/* Greater LA Electricity Grid */}
-      {filtered.length > 0 ? (
-        <section
-          aria-label="Greater LA Electricity Costs"
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
-        >
-          {filtered.map((city) => {
-            const e = city.electric;
-            const monthlyBill =
-              tier === "low" ? e?.low_bill : tier === "high" ? e?.high_bill : e?.mid_bill;
-            const activeKwh = tier === "low" ? "350 kWh" : tier === "high" ? "1,200 kWh" : "650 kWh";
-
-            return (
-              <article
-                key={city.domain}
-                className="flex flex-col justify-between rounded-2xl bg-white border border-slate-200 p-5 shadow-sm hover:border-amber-400 transition"
-              >
-                <div className="space-y-3">
-                  {/* City Flag */}
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-2 pr-2.5 rounded-md border border-slate-300 bg-white overflow-hidden text-xs font-black text-slate-900 shadow-xs">
-                      <span
-                        className="inline-flex items-center justify-center px-2 py-1 text-white tracking-wider"
-                        style={{
-                          background: city.primary,
-                          borderRight: `3px solid ${city.accent}`,
-                        }}
-                      >
-                        {city.code}
-                      </span>
-                      <span className="truncate max-w-[150px]">{city.cityName}</span>
+      {/* Greater LA Editorial City Grid */}
+      <section
+        aria-label="Greater LA Cities"
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
+      >
+        {filtered.map((city) => {
+          const bill = getTierBill(city, tier);
+          return (
+            <article
+              key={city.domain}
+              className="flex flex-col justify-between rounded-xl bg-[#1D3A2E] border border-[#EFECE1]/25 p-5 hover:bg-[#244739] transition"
+            >
+              <div className="space-y-4">
+                <div className="flex items-start justify-between gap-2">
+                  <div className="inline-flex items-center gap-2.5">
+                    <span className="inline-flex items-center justify-center w-8 h-8 rounded border border-[#EFECE1]/40 bg-[#132920] text-[11px] font-bold tracking-wider text-[#EFECE1]">
+                      {city.code}
                     </span>
-                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md border border-amber-300 bg-amber-50 text-amber-950 text-[11px] font-bold">
-                      <span aria-hidden="true">⚡</span> Electric
-                    </span>
+                    <div>
+                      <h2 className="text-base font-medium text-[#EFECE1] leading-tight">
+                        {city.cityName}
+                      </h2>
+                      <p className="text-xs text-[#A7B8AE] mt-0.5 truncate max-w-[165px]">
+                        {city.provider_name || "Electric Utility"}
+                      </p>
+                    </div>
                   </div>
-
-                  {/* Provider / Domain */}
-                  <p className="text-xs text-slate-500 truncate">
-                    {e?.provider_name ? (
-                      <span className="font-semibold text-slate-700">{e.provider_name}</span>
-                    ) : (
-                      <span className="font-mono">{city.domain}</span>
-                    )}
-                  </p>
-
-                  {/* Electric Cost Block */}
-                  {e && (monthlyBill != null || e.avg_cents_kwh != null || e.rate_summary) ? (
-                    <div className="rounded-xl bg-amber-50/70 border border-amber-200 p-3.5 space-y-1.5">
-                      <div className="flex items-baseline justify-between gap-2">
-                        <span className="text-2xl font-black text-slate-950">
-                          {monthlyBill != null ? `${formatMoney(monthlyBill)}/mo` : e.avg_cents_kwh != null ? `${e.avg_cents_kwh}¢/kWh` : "View Rate"}
-                        </span>
-                        <span className="text-[11px] font-bold text-amber-900">
-                          {activeKwh}
-                        </span>
-                      </div>
-                      {e.avg_cents_kwh != null && monthlyBill != null && (
-                        <p className="text-[11px] text-slate-700">
-                          Avg rate: <strong>{e.avg_cents_kwh}¢/kWh</strong>
-                        </p>
-                      )}
-                      {e.rate_summary && (
-                        <p className="text-xs text-slate-700 line-clamp-2">{e.rate_summary}</p>
-                      )}
-                      {e.accepts_credit_card && (
-                        <p className="text-[11px] text-slate-600 pt-1 border-t border-amber-200/70">
-                          Card: <strong>{e.accepts_credit_card}</strong>
-                          {e.cc_fee_note ? ` • ${e.cc_fee_note}` : ""}
-                        </p>
-                      )}
-                    </div>
-                  ) : (
-                    <div className="rounded-xl bg-slate-50 border border-slate-200 p-3.5 text-xs text-slate-500 italic">
-                      Electric rate table pending crawl for {city.domain}.
-                    </div>
-                  )}
+                  <span className="shrink-0 rounded border border-[#EFECE1]/25 bg-[#132920] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-[#D9C9A3]">
+                    Electric
+                  </span>
                 </div>
 
-                {/* Card Footer */}
-                <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
-                  {e?.payment_url ? (
-                    <a
-                      href={e.payment_url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="font-semibold text-slate-600 hover:text-slate-900"
-                    >
-                      Pay Portal ↗
-                    </a>
-                  ) : (
-                    <span className="text-slate-400 font-mono truncate max-w-[140px]">
-                      {city.domain}
-                    </span>
-                  )}
-                  <Link
-                    href={`/${city.citySlug}/electricity`}
-                    className="font-bold text-blue-700 hover:underline"
+                {/* Big Serif Monthly Bill Readout */}
+                <div className="border border-[#EFECE1]/20 rounded-lg bg-[#132920]/70 px-4 py-3 flex items-baseline justify-between">
+                  <span className="font-serif text-3xl font-normal tracking-tight text-[#EFECE1]">
+                    {bill != null ? `$${Math.round(bill)}/mo` : "Pending"}
+                  </span>
+                  <span className="text-[11px] uppercase tracking-[0.12em] text-[#A7B8AE]">
+                    {tier} kWh
+                  </span>
+                </div>
+              </div>
+
+              <div className="mt-4 pt-3 border-t border-[#EFECE1]/15 flex items-center justify-between gap-2 text-xs">
+                {city.payment_url ? (
+                  <a
+                    href={city.payment_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 rounded border border-[#EFECE1]/35 px-2.5 py-1 text-[#EFECE1] hover:bg-[#EFECE1] hover:text-[#132920] transition font-medium"
                   >
-                    Electric Guide &rarr;
-                  </Link>
-                </div>
-              </article>
-            );
-          })}
-        </section>
-      ) : (
-        <div className="rounded-2xl bg-white border border-slate-200 p-8 text-center text-sm text-slate-500">
-          No cities matched &ldquo;{query}&rdquo;.{" "}
-          <button
-            type="button"
-            onClick={() => {
-              setQuery("");
-              setOnlyWithRates(false);
-            }}
-            className="font-bold text-blue-700 hover:underline"
-          >
-            Reset filters
-          </button>
-        </div>
-      )}
+                    Pay Portal <span aria-hidden="true">↗</span>
+                  </a>
+                ) : (
+                  <span className="text-[#A7B8AE]">Portal pending</span>
+                )}
+                <Link
+                  href={`/${city.citySlug}/electricity`}
+                  className="font-semibold text-[#D9C9A3] hover:text-[#EFECE1] transition"
+                >
+                  Electric Guide &rarr;
+                </Link>
+              </div>
+            </article>
+          );
+        })}
+      </section>
     </div>
   );
 }
