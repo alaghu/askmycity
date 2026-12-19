@@ -57,3 +57,32 @@ export function getCityUtilities(domain: string): CityUtility[] {
     )
     .all(domain.trim().toLowerCase()) as CityUtility[];
 }
+
+
+export interface ElectricRateRow {
+  domain: string;
+  provider_name?: string | null;
+  rate_summary?: string | null;
+  low_bill?: number | null;
+  mid_bill?: number | null;
+  high_bill?: number | null;
+  avg_cents_kwh?: number | null;
+  fixed_charge?: number | null;
+  accepts_credit_card?: string | null;
+  cc_fee_note?: string | null;
+  payment_url?: string | null;
+  rate_url?: string | null;
+  [key: string]: unknown;
+}
+
+export function getElectricRate(domain: string): ElectricRateRow | null {
+  try {
+    const db = getDb();
+    const row = db
+      .prepare("SELECT * FROM civic_electric_rates WHERE LOWER(domain) = LOWER(?) LIMIT 1")
+      .get(domain) as ElectricRateRow | undefined;
+    return row ?? null;
+  } catch {
+    return null;
+  }
+}
